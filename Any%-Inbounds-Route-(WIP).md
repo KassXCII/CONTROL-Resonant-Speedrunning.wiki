@@ -64,6 +64,9 @@
     * 3 Distorted Forms
     * 800 Source
 
+* Skills
+    * Dominance
+
 ### Central Vendor
 * Primary
     * Precise Agility
@@ -89,6 +92,11 @@
     * 2 Fragments (for later)
     * 8 Distorted Form
     * 1000 Source
+
+* Skills
+   1. All-Rounder
+   1. Extra Impact
+   1. Perfect Dodge
 
 ### Underpass Vendor
 * Secondary
@@ -121,3 +129,20 @@
 
 ### Hedron Level Up
 * Just fucking get whatever you can
+
+
+## Skills to be routed
+1. Retribution
+1. Agile Response
+1. Skilled Backstab
+1. Resurgence
+1. Sustained Assault
+1. Restorative Dodge
+1. Impressive Comeback
+1. Restorative Dominance
+1. Rising Heat
+1. Decisive Step-Up
+1. Sanctioned Retaliation
+1. Bacstab Recovery
+1. Heightened State
+
