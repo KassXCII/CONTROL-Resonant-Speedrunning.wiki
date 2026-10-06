@@ -98,6 +98,10 @@
    1. Extra Impact
    1. Perfect Dodge
 
+### CFD Level-up
+* Skills
+* Living Shards
+
 ### Underpass Vendor
 * Secondary
     * Drill_2
