@@ -146,3 +146,16 @@
 1. Bacstab Recovery
 1. Heightened State
 
+
+## Unknown Skips
+1. Jump off right side of first "bridge" and dash into grav wall
+1. Fall off corner and dash into grav wall
+1. Go to vendor -> level up
+1. Do one probe
+1. Do link (Hedron Proxy)
+1. Do second probe
+1. Ride "bridge" back to OH
+1. Jump off left side of first "bridge" and dash into grav wall
+1. Run past HOTEL sign
+1. Max Jump to next island (Jump -> Elevate -> Late Jump -> 3-hit -> Dash -> 3-hit -> Dash -> Reach)
+1. Run straight ahead to link (Hedron Factor)
