@@ -59,18 +59,22 @@
     * Sharp Recovery
 * Combo Finishers
     * Wide Strike
+* Resources
+    * 1 Corrupted Element
+    * 3 Distorted Forms
+    * 800 Source
 
 ### Central Vendor
 * Primary
     * Precise Agility
     * Cut and Run
     * Added Authority
-* Secondary\*
-    * Drill_1
-* Combo Finishers\*
-    * WideEdge_1
-    * CF6_0
-    * CF7_0
+* Resources
+    * 4 Sliver
+    * 2 Splinter
+    * 8 Corrupted Elements
+    * 12 Distorted Form
+    * 2000 Source
 
 \*Unconfirmed
 
@@ -78,3 +82,16 @@
 ### WIZ Vendor (Max. 3,650 Source)
 * Aberrant Primary
     * Lasting Impression
+* Secondary\*
+    * Drill_1
+* Combo Finishers\*
+    * WideEdge_1
+    * CF6_0
+    * CF7_0
+* Resources
+    * 3 Sliver
+    * 2 Splinter
+    * 8 Distorted Form
+    * 1000 Source
+
+
