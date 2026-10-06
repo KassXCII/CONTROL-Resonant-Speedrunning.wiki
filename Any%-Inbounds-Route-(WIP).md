@@ -51,7 +51,7 @@
 
 
 ## Leveling
-### Battery Puzzle (Maximum 1,200 Source)
+### Battery Puzzle
 * Skill Tree
     * Dominance
 * Primary
@@ -70,28 +70,54 @@
     * Cut and Run
     * Added Authority
 * Resources
-    * 4 Sliver
-    * 2 Splinter
+    * 7 Sliver (4 + 3 for later)
+    * 5 Splinter (3 + 2 for later)
     * 8 Corrupted Elements
     * 12 Distorted Form
     * 2000 Source
 
-\*Unconfirmed
-
-
-### WIZ Vendor (Max. 3,650 Source)
+### WIZ Vendor
 * Aberrant Primary
     * Lasting Impression
-* Secondary\*
+* Secondary
     * Drill_1
-* Combo Finishers\*
+* Combo Finishers
     * WideEdge_1
     * CF6_0
     * CF7_0
 * Resources
-    * 3 Sliver
-    * 2 Splinter
+    * 2 Fragments (for later)
     * 8 Distorted Form
     * 1000 Source
 
+### Underpass Vendor
+* Secondary
+    * Drill_2
+    * Drill_3
+* Combo Finishers
+    * WideEdge_1
+    * SplitOrbit_1
+* Resources
+    * 3 Sliver (may need to revisit Central)
+    * 3 Splinter (may need to revisit Central)
+    * 4 Fungal Growth
+    * 14 Corrupted Elements
+    * 1750 Source
 
+### PCT Level Up
+* Get generic Aberrant strength
+
+### Unknown Vendor Level Up
+* Secondary
+    * Drill_4
+* Primary
+    * Striking Addition
+* Resources
+    * 3 Cuts
+    * 4 Remnants
+    * 4 Patterned Thoughts
+    * 4 Fungal Growth
+    * 2250 Source
+
+### Hedron Level Up
+* Just fucking get whatever you can
