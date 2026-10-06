@@ -34,9 +34,6 @@
     * Aberrant Primary (do as much as you can in the following order)
         * Dodge Strike
         * Sharp Recovery
-        * Added Authority
-        * Precise Agility
-        * Cut and Run
     * Aberrant Combo Finishers
         * Wide Strike
 1. Exit Gap
@@ -47,3 +44,37 @@
 ### Central
 1. Run through sewers
 1. Collect LRC in first room with batteries (Power 1)
+
+
+
+
+
+
+## Leveling
+### Battery Puzzle (Maximum 1,200 Source)
+* Skill Tree
+    * Dominance
+* Primary
+    * Dodge Strike
+    * Sharp Recovery
+* Combo Finishers
+    * Wide Strike
+
+### Central Vendor
+* Primary
+    * Precise Agility
+    * Cut and Run
+    * Added Authority
+* Secondary\*
+    * Drill_1
+* Combo Finishers\*
+    * WideEdge_1
+    * CF6_0
+    * CF7_0
+
+\*Unconfirmed
+
+
+### WIZ Vendor (Max. 3,650 Source)
+* Aberrant Primary
+    * Lasting Impression
