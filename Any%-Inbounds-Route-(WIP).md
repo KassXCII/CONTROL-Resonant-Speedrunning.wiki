@@ -57,12 +57,14 @@
 * Primary
     * Dodge Strike
     * Sharp Recovery
+    * Added Authority
 * Combo Finishers
     * Wide Strike
 * Resources
-    * 1 Corrupted Element
-    * 3 Distorted Forms
-    * 800 Source
+    * 3 Distorted Forms  
+    * 5 Corrupted Element (minimum 3)
+    * 1 Sliver
+    * 1,200 Source
 
 * Skills
     * Dominance
@@ -73,24 +75,31 @@
     * Cut and Run
     * Added Authority
 * Resources
-    * 7 Sliver (4 + 3 for later)
-    * 5 Splinter (3 + 2 for later)
-    * 8 Corrupted Elements
-    * 12 Distorted Form
-    * 2000 Source
+    * 2 Distorted Form
+    * 4 Corrupted Elements (6 if no Added Authority)
+    * 600 Source
+
+### Evac
+**If no early Added Authority**
+* Resources
+    * 4 Corrupted Elements
+    * 1 Sliver
+    * 2 Splinter (for later)
+    * 400 Source
 
 ### WIZ Vendor
 * Aberrant Primary
     * Lasting Impression
 * Secondary
-    * Drill_1
+    * Debilitate
 * Combo Finishers
-    * WideEdge_1
+    * Power Slice
     * CF6_0
     * CF7_0
 * Resources
-    * 2 Fragments (for later)
-    * 8 Distorted Form
+    * 2 Warped Resonance
+    * 4 Distorted Form
+    * 3 Fragments
     * 1000 Source
 
 * Skills
