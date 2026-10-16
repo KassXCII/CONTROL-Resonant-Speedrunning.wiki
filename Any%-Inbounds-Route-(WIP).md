@@ -74,10 +74,12 @@
     * Precise Agility
     * Cut and Run
     * Added Authority
+    * Debilitate
 * Resources
-    * 2 Distorted Form
+    * 6 Distorted Form
     * 4 Corrupted Elements (6 if no Added Authority)
-    * 600 Source
+    * 2 Splinters
+    * 1,100 Source
 
 ### Evac
 **If no early Added Authority**
